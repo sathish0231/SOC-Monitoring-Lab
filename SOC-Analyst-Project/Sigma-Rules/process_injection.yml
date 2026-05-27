@@ -1,0 +1,69 @@
+title: Process Injection Detection
+id: b2c3d4e5-f6a7-8901-bcde-f12345678901
+status: stable
+description: Detects process injection techniques including DLL injection, reflective injection, and shellcode injection via PowerShell or native APIs.
+references:
+  - https://attack.mitre.org/techniques/T1055/
+  - https://attack.mitre.org/techniques/T1055/001/
+  - https://attack.mitre.org/techniques/T1055/012/
+author: Cipherkrish69x
+date: 2024/01/01
+modified: 2025/05/26
+tags:
+  - attack.defense_evasion
+  - attack.privilege_escalation
+  - attack.t1055
+  - attack.t1055.001
+  - attack.t1055.012
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_powershell:
+    Image|endswith: '\powershell.exe'
+    CommandLine|contains:
+      - 'VirtualAlloc'
+      - 'WriteProcessMemory'
+      - 'CreateRemoteThread'
+      - 'Invoke-ReflectivePEInjection'
+      - 'NtCreateThreadEx'
+  selection_suspicious_parent:
+    ParentImage|endswith:
+      - '\winword.exe'
+      - '\excel.exe'
+      - '\outlook.exe'
+    Image|endswith:
+      - '\powershell.exe'
+      - '\cmd.exe'
+      - '\wscript.exe'
+      - '\cscript.exe'
+  selection_api_calls:
+    EventID: 10
+    TargetImage|endswith:
+      - '\lsass.exe'
+      - '\svchost.exe'
+    GrantedAccess:
+      - '0x1010'
+      - '0x1410'
+      - '0x147a'
+  condition: 1 of selection_*
+fields:
+  - Image
+  - CommandLine
+  - ParentImage
+  - TargetImage
+  - GrantedAccess
+  - ProcessId
+falsepositives:
+  - Legitimate security tools (AV, EDR agents)
+  - Debugging tools used by developers
+  - Some enterprise software with legitimate injection mechanisms
+level: critical
+mitre:
+  tactic:
+    - Defense Evasion
+    - Privilege Escalation
+  technique: Process Injection (T1055)
+  subtechnique:
+    - DLL Injection (T1055.001)
+    - Process Hollowing (T1055.012)

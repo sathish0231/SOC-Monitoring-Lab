@@ -1,0 +1,10 @@
+server.host: "0.0.0.0"
+server.shutdownTimeout: "5s"
+
+elasticsearch.hosts: ["http://elasticsearch:9200"]
+elasticsearch.username: "kibana_system"
+elasticsearch.password: "Muzep5SwzwsR3C_1izy4"
+
+xpack.security.encryptionKey: "abcdefghijklmnopqrstuvwxyz123456"
+xpack.encryptedSavedObjects.encryptionKey: "abcdefghijklmnopqrstuvwxyz123456"
+xpack.reporting.encryptionKey: "abcdefghijklmnopqrstuvwxyz123456"

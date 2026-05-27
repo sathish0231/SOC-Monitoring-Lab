@@ -1,0 +1,46 @@
+title: Brute Force Login Attack Detection
+id: a1b2c3d4-e5f6-7890-abcd-ef1234567890
+status: stable
+description: Detects multiple failed login attempts indicating a brute force attack on SSH, RDP, or web services.
+references:
+  - https://attack.mitre.org/techniques/T1110/
+  - https://attack.mitre.org/techniques/T1110/001/
+author: Cipherkrish69x
+date: 2024/01/01
+modified: 2025/05/26
+tags:
+  - attack.credential_access
+  - attack.t1110
+  - attack.t1110.001
+  - attack.t1110.003
+logsource:
+  category: authentication
+  product: linux
+detection:
+  selection:
+    EventID:
+      - 4625   # Windows failed logon
+      - 4771   # Kerberos pre-auth failed
+    keywords:
+      - 'Failed password'
+      - 'authentication failure'
+      - 'Invalid user'
+  timeframe: 1m
+  condition: selection | count() by src_ip > 5
+fields:
+  - src_ip
+  - dst_ip
+  - user
+  - EventID
+  - LogonType
+falsepositives:
+  - Misconfigured services with wrong credentials
+  - Automated deployment tools during setup
+  - Legitimate users who forgot their password
+level: high
+mitre:
+  tactic: Credential Access
+  technique: Brute Force (T1110)
+  subtechnique:
+    - Password Guessing (T1110.001)
+    - Password Spraying (T1110.003)

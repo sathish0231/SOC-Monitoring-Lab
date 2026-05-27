@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SOC Dashboard v2</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;600;700&display=swap');
+:root{--bg:#030a0e;--bg2:#071520;--bg3:#0a1f2e;--accent:#00ffe7;--red:#ff2d55;--yellow:#ffd60a;--blue:#0af;--green:#39ff14;--purple:#bf5fff;--dim:#1e3a4a;--text:#c8e6f0;--mono:'Share Tech Mono',monospace;--sans:'Rajdhani',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);min-height:100vh}
+body::before{content:'';position:fixed;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,255,231,.015) 2px,rgba(0,255,231,.015) 4px);pointer-events:none;z-index:9999}
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 28px;background:var(--bg2);border-bottom:2px solid var(--accent);box-shadow:0 0 30px rgba(0,255,231,.15)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-icon{width:38px;height:38px;background:linear-gradient(135deg,var(--accent),var(--blue));clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);display:flex;align-items:center;justify-content:center;font-size:18px;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 10px var(--accent)}50%{box-shadow:0 0 25px var(--accent),0 0 50px var(--accent)}}
+.logo-text h1{font-size:1.4rem;color:var(--accent);letter-spacing:3px;font-weight:700}
+.logo-text p{font-size:.7rem;opacity:.6;letter-spacing:2px;font-family:var(--mono)}
+.header-right{display:flex;align-items:center;gap:20px}
+.live-badge{display:flex;align-items:center;gap:6px;background:rgba(255,45,85,.15);border:1px solid var(--red);padding:4px 12px;border-radius:20px;font-size:.75rem;color:var(--red);font-family:var(--mono)}
+.live-dot{width:7px;height:7px;background:var(--red);border-radius:50%;animation:blink 1s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+#clock{font-family:var(--mono);font-size:.9rem;color:var(--accent)}
+.stats-row{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;padding:16px 20px}
+.stat-card{background:var(--bg2);border:1px solid var(--dim);border-top:3px solid var(--card-color,var(--accent));padding:12px;border-radius:4px;text-align:center;cursor:pointer;transition:.2s}
+.stat-card:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.stat-card .val{font-size:2rem;font-weight:700;font-family:var(--mono);color:var(--card-color,var(--accent))}
+.stat-card .lbl{font-size:.65rem;opacity:.6;letter-spacing:1.5px;text-transform:uppercase;margin-top:2px}
+.main-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;padding:0 20px 16px}
+.card{background:var(--bg2);border:1px solid var(--dim);border-radius:6px;overflow:hidden}
+.card.half{grid-column:span 2}
+.card-header{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;background:var(--bg3);border-bottom:1px solid var(--dim);font-size:.8rem;letter-spacing:2px;text-transform:uppercase;font-family:var(--mono)}
+.card-header .title{color:var(--accent)}
+.card-header .badge{padding:2px 8px;border-radius:3px;font-size:.65rem;background:rgba(0,255,231,.1);color:var(--accent);border:1px solid var(--accent)}
+.soc-table{width:100%;border-collapse:collapse;font-size:.8rem}
+.soc-table th{padding:8px 12px;text-align:left;background:var(--bg3);color:var(--accent);font-family:var(--mono);font-size:.7rem;letter-spacing:1px;border-bottom:1px solid var(--dim)}
+.soc-table td{padding:8px 12px;border-bottom:1px solid rgba(30,58,74,.5)}
+.soc-table tr:hover td{background:rgba(0,255,231,.04)}
+.badge-CRITICAL{color:#fff;background:var(--red);padding:2px 7px;border-radius:3px;font-size:.65rem;font-weight:700}
+.badge-HIGH{color:#000;background:var(--yellow);padding:2px 7px;border-radius:3px;font-size:.65rem;font-weight:700}
+.badge-MEDIUM{color:#000;background:var(--blue);padding:2px 7px;border-radius:3px;font-size:.65rem;font-weight:700}
+.badge-LOW{color:#000;background:var(--green);padding:2px 7px;border-radius:3px;font-size:.65rem;font-weight:700}
+.badge-NEW{color:#fff;background:var(--purple);padding:2px 7px;border-radius:3px;font-size:.65rem}
+.badge-ACK{color:#000;background:var(--yellow);padding:2px 7px;border-radius:3px;font-size:.65rem}
+.badge-CLOSED{color:#fff;background:#333;padding:2px 7px;border-radius:3px;font-size:.65rem}
+.bar-chart{padding:16px}
+.bar-row{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.bar-label{width:140px;font-size:.75rem;font-family:var(--mono);color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar-track{flex:1;background:var(--dim);border-radius:2px;height:14px}
+.bar-fill{height:100%;border-radius:2px;transition:width 1s ease;position:relative}
+.bar-fill::after{content:attr(data-val);position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:.65rem;font-family:var(--mono);color:#000;font-weight:700}
+.log-panel{padding:12px 16px;font-family:var(--mono);font-size:.72rem;max-height:180px;overflow-y:auto}
+.log-entry{padding:3px 0;border-bottom:1px solid rgba(30,58,74,.3)}
+.log-ALERT{color:var(--red)}
+.log-BLOCK{color:var(--purple)}
+.log-ML{color:var(--blue)}
+.log-SOAR{color:var(--yellow)}
+.log-INFO{color:var(--text);opacity:.7}
+.mitre-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:14px}
+.mitre-card{background:var(--bg3);border:1px solid var(--dim);border-left:3px solid var(--purple);padding:10px 14px;border-radius:3px}
+.mitre-card .tid{font-family:var(--mono);font-size:.7rem;color:var(--purple)}
+.mitre-card .tname{font-size:.85rem;font-weight:600;color:var(--text);margin:2px 0}
+.mitre-card .ttac{font-size:.65rem;opacity:.5}
+.mitre-card .tstatus{font-size:.65rem;color:var(--green);margin-top:4px}
+.donut-wrap{display:flex;align-items:center;justify-content:center;gap:24px;padding:16px}
+svg.donut{width:120px;height:120px}
+.donut-legend{display:flex;flex-direction:column;gap:6px}
+.legend-item{display:flex;align-items:center;gap:8px;font-size:.75rem}
+.legend-dot{width:10px;height:10px;border-radius:50%}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">
+    <div class="logo-icon">🛡</div>
+    <div class="logo-text">
+      <h1>SOC ANALYST PROJECT</h1>
+      <p>SECURITY OPERATIONS CENTER </p>
+    </div>
+  </div>
+  <div class="header-right">
+    <div class="live-badge"><div class="live-dot"></div>LIVE</div>
+    <div id="clock">--:--:--</div>
+  </div>
+</header>
+<div class="stats-row">
+  <div class="stat-card" style="--card-color:var(--red)"><div class="val" id="s-total">24</div><div class="lbl">Total Alerts</div></div>
+  <div class="stat-card" style="--card-color:var(--red)"><div class="val">4</div><div class="lbl">Critical</div></div>
+  <div class="stat-card" style="--card-color:var(--yellow)"><div class="val">8</div><div class="lbl">High</div></div>
+  <div class="stat-card" style="--card-color:var(--blue)"><div class="val">9</div><div class="lbl">Medium</div></div>
+  <div class="stat-card" style="--card-color:var(--green)"><div class="val">18</div><div class="lbl">Resolved</div></div>
+  <div class="stat-card" style="--card-color:var(--purple)"><div class="val">12</div><div class="lbl">Blocked IPs</div></div>
+  <div class="stat-card" style="--card-color:var(--blue)"><div class="val">3</div><div class="lbl">ML Anomalies</div></div>
+  <div class="stat-card" style="--card-color:var(--accent)"><div class="val">5</div><div class="lbl">Sigma Rules</div></div>
+</div>
+<div class="main-grid">
+  <div class="card half">
+    <div class="card-header"><span class="title">🚨 LIVE ALERTS</span><span class="badge">7 alerts</span></div>
+    <div style="overflow-x:auto;max-height:260px;overflow-y:auto">
+      <table class="soc-table">
+        <thead><tr><th>TIME</th><th>RULE</th><th>SOURCE IP</th><th>HOST</th><th>SEVERITY</th><th>MITRE</th><th>STATUS</th></tr></thead>
+        <tbody id="alert-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-header"><span class="title">📊 SEVERITY BREAKDOWN</span></div>
+    <div class="donut-wrap">
+      <svg class="donut" viewBox="0 0 36 36">
+        <circle cx="18" cy="18" r="15.9" fill="none" stroke="#071520" stroke-width="3.8"/>
+        <circle cx="18" cy="18" r="15.9" fill="none" stroke="#ff2d55" stroke-width="3.8" stroke-dasharray="16.6 83.4" stroke-dashoffset="25"/>
+        <circle cx="18" cy="18" r="15.9" fill="none" stroke="#ffd60a" stroke-width="3.8" stroke-dasharray="33.3 66.7" stroke-dashoffset="8.4"/>
+        <circle cx="18" cy="18" r="15.9" fill="none" stroke="#00aaff" stroke-width="3.8" stroke-dasharray="37.5 62.5" stroke-dashoffset="-24.9"/>
+        <circle cx="18" cy="18" r="15.9" fill="none" stroke="#39ff14" stroke-width="3.8" stroke-dasharray="12.5 87.5" stroke-dashoffset="-62.4"/>
+        <text x="18" y="19.5" text-anchor="middle" font-size="5" fill="#00ffe7" font-family="monospace">24</text>
+      </svg>
+      <div class="donut-legend">
+        <div class="legend-item"><div class="legend-dot" style="background:var(--red)"></div>Critical (4)</div>
+        <div class="legend-item"><div class="legend-dot" style="background:var(--yellow)"></div>High (8)</div>
+        <div class="legend-item"><div class="legend-dot" style="background:var(--blue)"></div>Medium (9)</div>
+        <div class="legend-item"><div class="legend-dot" style="background:var(--green)"></div>Low (3)</div>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-header"><span class="title">🎯 MITRE ATT&CK</span><span class="badge">5 active</span></div>
+    <div class="mitre-grid">
+      <div class="mitre-card"><div class="tid">T1110</div><div class="tname">Brute Force</div><div class="ttac">Credential Access</div><div class="tstatus">✅ Active</div></div>
+      <div class="mitre-card"><div class="tid">T1055</div><div class="tname">Process Injection</div><div class="ttac">Defense Evasion</div><div class="tstatus">✅ Active</div></div>
+      <div class="mitre-card"><div class="tid">T1486</div><div class="tname">Ransomware</div><div class="ttac">Impact</div><div class="tstatus">✅ Active</div></div>
+      <div class="mitre-card"><div class="tid">T1021</div><div class="tname">Lateral Movement</div><div class="ttac">Lateral Movement</div><div class="tstatus">✅ Active</div></div>
+      <div class="mitre-card"><div class="tid">T1071</div><div class="tname">DNS C2</div><div class="ttac">Command & Control</div><div class="tstatus">✅ Active</div></div>
+      <div class="mitre-card" style="border-left-color:var(--dim)"><div class="tid">T1003</div><div class="tname">Cred Dumping</div><div class="ttac">Credential Access</div><div class="tstatus" style="color:var(--yellow)">🔜 Planned</div></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-header"><span class="title">🌍 TOP SOURCE IPs</span></div>
+    <div class="bar-chart" id="ip-bars"></div>
+  </div>
+  <div class="card half">
+    <div class="card-header"><span class="title">🧠 ML ANOMALY DETECTION</span><span class="badge">Isolation Forest</span></div>
+    <div style="overflow-x:auto">
+      <table class="soc-table">
+        <thead><tr><th>USER</th><th>SCORE</th><th>LOGINS</th><th>UNIQUE IPs</th><th>COUNTRIES</th><th>FAIL RATE</th><th>SEVERITY</th></tr></thead>
+        <tbody id="ml-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-header"><span class="title">📋 LIVE EVENT LOG</span></div>
+    <div class="log-panel" id="log-panel"></div>
+  </div>
+</div>
+<script>
+const ALERTS=[
+  {time:"09:42:11",rule:"Brute Force Detection",src:"192.168.1.45",host:"web-server-01",sev:"CRITICAL",mitre:"T1110",status:"NEW"},
+  {time:"09:38:55",rule:"Process Injection",src:"10.0.0.23",host:"win-client-03",sev:"CRITICAL",mitre:"T1055",status:"NEW"},
+  {time:"09:35:20",rule:"Suspicious DNS Query",src:"172.16.0.12",host:"hr-laptop-02",sev:"MEDIUM",mitre:"T1071.004",status:"ACK"},
+  {time:"09:31:05",rule:"Lateral Movement",src:"10.0.0.15",host:"dc-server-01",sev:"HIGH",mitre:"T1021.002",status:"NEW"},
+  {time:"09:28:44",rule:"Ransomware Activity",src:"192.168.2.88",host:"finance-pc-01",sev:"CRITICAL",mitre:"T1486",status:"NEW"},
+  {time:"09:15:30",rule:"Brute Force Detection",src:"45.33.32.156",host:"ssh-gateway",sev:"HIGH",mitre:"T1110",status:"ACK"},
+  {time:"09:10:12",rule:"Suspicious DNS Query",src:"10.0.0.99",host:"dev-machine-01",sev:"MEDIUM",mitre:"T1071.004",status:"CLOSED"},
+];
+const ML=[
+  {user:"john.doe",score:"-0.48",logins:142,ips:9,countries:4,fail:"38%",sev:"CRITICAL"},
+  {user:"svc_backup",score:"-0.31",logins:87,ips:12,countries:2,fail:"12%",sev:"HIGH"},
+  {user:"mary.smith",score:"-0.22",logins:55,ips:6,countries:3,fail:"25%",sev:"HIGH"},
+];
+const IPS=[
+  {ip:"192.168.1.45",count:47,pct:90,color:"#ff2d55"},
+  {ip:"45.33.32.156",count:38,pct:73,color:"#ffd60a"},
+  {ip:"10.0.0.23",count:29,pct:56,color:"#ffd60a"},
+  {ip:"172.16.0.12",count:21,pct:40,color:"#00aaff"},
+  {ip:"192.168.2.88",count:14,pct:27,color:"#bf5fff"},
+];
+const LOGS=[
+  {type:"ALERT",msg:"09:42:11 [ALERT]  Brute force from 192.168.1.45"},
+  {type:"INFO",msg:"09:41:55 [INFO]   Elasticsearch healthy"},
+  {type:"SOAR",msg:"09:41:30 [SOAR]   TheHive case #1042 created"},
+  {type:"BLOCK",msg:"09:40:12 [BLOCK]  IP 45.33.32.156 blocked"},
+  {type:"ALERT",msg:"09:39:44 [ALERT]  Process injection on win-client-03"},
+  {type:"ML",msg:"09:38:20 [ML]     Anomaly: john.doe score -0.48"},
+  {type:"SOAR",msg:"09:37:05 [SOAR]   Slack notification sent"},
+  {type:"ALERT",msg:"09:36:30 [ALERT]  Ransomware on finance-pc-01"},
+];
+function updateClock(){document.getElementById('clock').textContent=new Date().toLocaleTimeString('en-GB')}
+setInterval(updateClock,1000);updateClock();
+document.getElementById('alert-tbody').innerHTML=ALERTS.map(a=>`<tr><td style="font-family:var(--mono);color:var(--accent)">${a.time}</td><td>${a.rule}</td><td style="font-family:var(--mono);color:var(--yellow)">${a.src}</td><td style="color:var(--blue)">${a.host}</td><td><span class="badge-${a.sev}">${a.sev}</span></td><td style="font-family:var(--mono);color:var(--purple)">${a.mitre}</td><td><span class="badge-${a.status}">${a.status}</span></td></tr>`).join('');
+document.getElementById('ml-tbody').innerHTML=ML.map(a=>`<tr><td style="font-family:var(--mono);color:var(--accent)">${a.user}</td><td style="color:var(--red)">${a.score}</td><td>${a.logins}</td><td style="color:var(--yellow)">${a.ips}</td><td>${a.countries}</td><td style="color:var(--red)">${a.fail}</td><td><span class="badge-${a.sev}">${a.sev}</span></td></tr>`).join('');
+document.getElementById('ip-bars').innerHTML=IPS.map(d=>`<div class="bar-row"><div class="bar-label">${d.ip}</div><div class="bar-track"><div class="bar-fill" style="width:${d.pct}%;background:${d.color}" data-val="${d.count}"></div></div></div>`).join('');
+let logs=[...LOGS],tick=0;
+function updateLogs(){tick++;const now=new Date().toLocaleTimeString('en-GB');logs.unshift({type:"INFO",msg:`${now} [INFO]   SOAR cycle #${50+tick} complete`});if(logs.length>10)logs.pop();document.getElementById('log-panel').innerHTML=logs.map(l=>`<div class="log-entry log-${l.type}">${l.msg}</div>`).join('');document.getElementById('s-total').textContent=24+(tick%4);}
+updateLogs();setInterval(updateLogs,5000);
+</script>
+</body>
+</html>

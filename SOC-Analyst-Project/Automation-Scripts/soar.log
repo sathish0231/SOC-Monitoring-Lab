@@ -1,0 +1,395 @@
+2026-05-26 09:38:06,354 [INFO] 🚀 SOC SOAR Integration started. Polling every 5 minutes...
+2026-05-26 09:38:06,428 [INFO] POST http://localhost:9200/soc-alerts-*/_search [status:401 duration:0.073s]
+2026-05-26 09:38:06,428 [ERROR] Elasticsearch fetch error: AuthenticationException(401, 'security_exception', 'unable to authenticate user [elastic] for REST request [/soc-alerts-*/_search]')
+2026-05-26 09:40:48,379 [INFO] 🚀 SOC SOAR Integration started. Polling every 5 minutes...
+2026-05-26 09:40:48,443 [INFO] POST http://localhost:9200/soc-alerts-*/_search [status:401 duration:0.063s]
+2026-05-26 09:40:48,443 [ERROR] Elasticsearch fetch error: AuthenticationException(401, 'security_exception', 'unable to authenticate user [elastic] for REST request [/soc-alerts-*/_search]')
+2026-05-26 09:45:56,484 [INFO] 🚀 SOC SOAR Integration started. Polling every 5 minutes...
+2026-05-26 09:45:56,492 [INFO] POST http://localhost:9200/soc-alerts-*/_search [status:400 duration:0.008s]
+2026-05-26 09:45:56,493 [ERROR] Elasticsearch fetch error: BadRequestError(400, 'media_type_header_exception', 'Invalid media-type value on headers [Accept, Content-Type]', Accept version must be either version 8 or 7, but found 9. Accept=application/vnd.elasticsearch+json; compatible-with=9)
+2026-05-26 09:49:22,277 [INFO] 🚀 SOC SOAR Integration started. Polling every 5 minutes...
+2026-05-26 09:49:22,347 [INFO] POST http://localhost:9200/soc-alerts-*/_search [status:401 duration:0.069s]
+2026-05-26 09:49:22,347 [ERROR] Elasticsearch fetch error: AuthenticationException(401, 'security_exception', 'unable to authenticate user [elastic] for REST request [/soc-alerts-*/_search]')
+2026-05-26 09:57:13,558 [INFO] 🚀 SOC SOAR Integration started. Polling every 5 minutes...
+2026-05-26 09:57:13,562 [INFO] POST http://localhost:9200/soc-alerts-*/_search [status:400 duration:0.003s]
+2026-05-26 09:57:13,562 [ERROR] Elasticsearch fetch error: BadRequestError(400, 'media_type_header_exception', 'Invalid media-type value on headers [Accept, Content-Type]', Accept version must be either version 8 or 7, but found 9. Accept=application/vnd.elasticsearch+json; compatible-with=9)
+2026-05-26 10:05:26,559 [INFO] 🚀 SOC SOAR Integration started. Polling every 5 minutes...
+2026-05-26 10:05:26,569 [INFO] POST http://localhost:9200/soc-alerts-*/_search [status:200 duration:0.008s]
+2026-05-26 10:05:26,569 [INFO] Fetched 0 alerts from Elasticsearch
+2026-05-26 10:10:26,573 [INFO] POST http://localhost:9200/soc-alerts-*/_search [status:200 duration:0.002s]
+2026-05-26 10:10:26,573 [INFO] Fetched 0 alerts from Elasticsearch
+2026-05-27 17:24:43,679 [INFO] 🚀 SOC SOAR Integration started. Polling every 5 minutes...
+2026-05-27 17:24:43,691 [INFO] POST http://localhost:9200/soc-alerts-*/_search [status:200 duration:0.010s]
+2026-05-27 17:24:43,691 [INFO] Fetched 0 alerts from Elasticsearch
+2026-05-27 17:26:35,278 [INFO] 🚀 SOC SOAR Integration started. Polling every 5 minutes...
+2026-05-27 17:26:35,282 [INFO] POST http://localhost:9200/soc-alerts-*/_search [status:200 duration:0.003s]
+2026-05-27 17:26:35,282 [INFO] Fetched 0 alerts from Elasticsearch
+2026-05-27 17:30:07,637 [INFO] 🚀 SOC SOAR Integration started. Polling every 5 minutes...
+2026-05-27 17:30:07,640 [INFO] POST http://localhost:9200/soc-alerts-*/_search [status:200 duration:0.003s]
+2026-05-27 17:30:07,641 [INFO] Fetched 0 alerts from Elasticsearch
+2026-05-27 17:32:21,377 [INFO] 🚀 SOC SOAR Integration started. Polling every 5 minutes...
+2026-05-27 17:32:21,381 [INFO] POST http://localhost:9200/soc-alerts-*/_search [status:200 duration:0.004s]
+2026-05-27 17:32:21,381 [INFO] Fetched 0 alerts from Elasticsearch
+2026-05-27 17:40:50,633 [INFO] 🚀 SOC SOAR Integration started. Polling every 5 minutes...
+2026-05-27 17:40:50,649 [INFO] POST http://localhost:9200/filebeat-*/_search [status:200 duration:0.015s]
+2026-05-27 17:40:50,650 [INFO] Fetched 26 alerts from Elasticsearch
+2026-05-27 17:40:50,650 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:40:50,724 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:40:51,208 [ERROR] Slack error 404
+2026-05-27 17:40:51,210 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:40:51,238 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:40:51,646 [ERROR] Slack error 404
+2026-05-27 17:40:51,647 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:40:51,676 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:40:51,961 [ERROR] Slack error 404
+2026-05-27 17:40:51,962 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:40:51,993 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:40:53,523 [ERROR] Slack error 404
+2026-05-27 17:40:53,525 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:40:53,562 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:40:57,222 [ERROR] Slack error 404
+2026-05-27 17:40:57,224 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:40:57,256 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:40:58,793 [ERROR] Slack error 404
+2026-05-27 17:40:58,794 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:40:58,823 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:40:59,498 [ERROR] Slack error 404
+2026-05-27 17:40:59,500 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:40:59,528 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:00,568 [ERROR] Slack error 404
+2026-05-27 17:41:00,569 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:00,701 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:01,013 [ERROR] Slack error 404
+2026-05-27 17:41:01,016 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:01,061 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:01,382 [ERROR] Slack error 404
+2026-05-27 17:41:01,384 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:01,413 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:02,250 [ERROR] Slack error 404
+2026-05-27 17:41:02,252 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:02,286 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:05,313 [ERROR] Slack error 404
+2026-05-27 17:41:05,314 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:05,343 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:09,497 [ERROR] Slack error 404
+2026-05-27 17:41:09,499 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:09,539 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:11,028 [ERROR] Slack error 404
+2026-05-27 17:41:11,030 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:11,071 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:12,157 [ERROR] Slack error 404
+2026-05-27 17:41:12,158 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:12,183 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:12,500 [ERROR] Slack error 404
+2026-05-27 17:41:12,502 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:12,540 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:13,331 [ERROR] Slack error 404
+2026-05-27 17:41:13,332 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:13,359 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:13,920 [ERROR] Slack error 404
+2026-05-27 17:41:13,921 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:13,945 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:14,648 [ERROR] Slack error 404
+2026-05-27 17:41:14,650 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:14,674 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:15,330 [ERROR] Slack error 404
+2026-05-27 17:41:15,331 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:15,367 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:16,037 [ERROR] Slack error 404
+2026-05-27 17:41:16,039 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:16,073 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:17,896 [ERROR] Slack error 404
+2026-05-27 17:41:17,898 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:17,921 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:26,980 [ERROR] Slack error 404
+2026-05-27 17:41:26,981 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:27,008 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:27,405 [ERROR] Slack error 404
+2026-05-27 17:41:27,406 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:27,442 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:27,884 [ERROR] Slack error 404
+2026-05-27 17:41:27,885 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:41:27,911 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:41:28,334 [ERROR] Slack error 404
+2026-05-27 17:46:42,480 [INFO] 🚀 SOC SOAR Integration started. Polling every 5 minutes...
+2026-05-27 17:46:42,532 [INFO] POST http://localhost:9200/filebeat-*/_search [status:200 duration:0.047s]
+2026-05-27 17:46:42,533 [INFO] Fetched 26 alerts from Elasticsearch
+2026-05-27 17:46:42,533 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:42,560 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:42,871 [ERROR] Slack error 404
+2026-05-27 17:46:42,872 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:42,910 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:43,199 [ERROR] Slack error 404
+2026-05-27 17:46:43,201 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:43,233 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:43,594 [ERROR] Slack error 404
+2026-05-27 17:46:43,595 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:43,617 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:43,915 [ERROR] Slack error 404
+2026-05-27 17:46:43,916 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:43,942 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:44,235 [ERROR] Slack error 404
+2026-05-27 17:46:44,236 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:44,260 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:44,536 [ERROR] Slack error 404
+2026-05-27 17:46:44,537 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:44,559 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:44,840 [ERROR] Slack error 404
+2026-05-27 17:46:44,841 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:44,866 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:45,175 [ERROR] Slack error 404
+2026-05-27 17:46:45,177 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:45,204 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:45,495 [ERROR] Slack error 404
+2026-05-27 17:46:45,497 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:45,526 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:45,846 [ERROR] Slack error 404
+2026-05-27 17:46:45,848 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:45,914 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:46,210 [ERROR] Slack error 404
+2026-05-27 17:46:46,212 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:46,257 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:46,549 [ERROR] Slack error 404
+2026-05-27 17:46:46,550 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:46,577 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:46,861 [ERROR] Slack error 404
+2026-05-27 17:46:46,862 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:46,888 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:47,169 [ERROR] Slack error 404
+2026-05-27 17:46:47,169 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:47,198 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:47,516 [ERROR] Slack error 404
+2026-05-27 17:46:47,517 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:47,539 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:47,832 [ERROR] Slack error 404
+2026-05-27 17:46:47,833 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:47,863 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:48,147 [ERROR] Slack error 404
+2026-05-27 17:46:48,148 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:48,184 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:48,479 [ERROR] Slack error 404
+2026-05-27 17:46:48,481 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:48,515 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:48,800 [ERROR] Slack error 404
+2026-05-27 17:46:48,801 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:48,836 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:49,114 [ERROR] Slack error 404
+2026-05-27 17:46:49,115 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:49,144 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:49,453 [ERROR] Slack error 404
+2026-05-27 17:46:49,454 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:49,475 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:49,771 [ERROR] Slack error 404
+2026-05-27 17:46:49,772 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:49,812 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:50,120 [ERROR] Slack error 404
+2026-05-27 17:46:50,121 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:50,148 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:50,443 [ERROR] Slack error 404
+2026-05-27 17:46:50,444 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:50,476 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:46:50,826 [ERROR] Slack error 404
+2026-05-27 17:46:50,828 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:46:50,856 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:47:06,803 [INFO] 🚀 SOC SOAR Integration started. Polling every 5 minutes...
+2026-05-27 17:47:06,809 [INFO] POST http://localhost:9200/filebeat-*/_search [status:200 duration:0.006s]
+2026-05-27 17:47:06,810 [INFO] Fetched 26 alerts from Elasticsearch
+2026-05-27 17:47:06,810 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:47:06,847 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:47:07,158 [ERROR] Slack error 404
+2026-05-27 17:47:07,160 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:47:07,190 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:47:07,489 [ERROR] Slack error 404
+2026-05-27 17:47:07,490 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:47:07,527 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:47:07,824 [ERROR] Slack error 404
+2026-05-27 17:47:07,826 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:47:07,856 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:47:08,135 [ERROR] Slack error 404
+2026-05-27 17:47:08,139 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:47:08,165 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:47:08,444 [ERROR] Slack error 404
+2026-05-27 17:47:08,446 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:47:08,466 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:47:08,770 [ERROR] Slack error 404
+2026-05-27 17:47:08,771 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:47:08,796 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:47:09,083 [ERROR] Slack error 404
+2026-05-27 17:47:09,084 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:47:09,112 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:47:09,396 [ERROR] Slack error 404
+2026-05-27 17:47:09,399 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:47:09,460 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,305 [INFO] 🚀 SOC SOAR Integration started. Polling every 5 minutes...
+2026-05-27 17:49:13,317 [INFO] POST http://localhost:9200/filebeat-*/_search [status:200 duration:0.009s]
+2026-05-27 17:49:13,317 [INFO] Fetched 26 alerts from Elasticsearch
+2026-05-27 17:49:13,317 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,356 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,356 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,386 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,387 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,425 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,426 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,457 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,457 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,502 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,503 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,538 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,538 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,572 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,572 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,607 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,607 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,641 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,642 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,672 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,672 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,695 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,696 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,722 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,722 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,744 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,744 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,768 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,769 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,798 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,799 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,832 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,833 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,870 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,871 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,902 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,903 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,944 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,944 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:13,978 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:13,978 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:14,011 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:14,012 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:14,052 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:14,053 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:14,079 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:14,079 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:14,101 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:14,101 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:14,126 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:49:14,127 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:49:14,156 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,021 [INFO] 🚀 SOC SOAR Integration started. Polling every 5 minutes...
+2026-05-27 17:51:42,033 [INFO] POST http://localhost:9200/filebeat-*/_search [status:200 duration:0.012s]
+2026-05-27 17:51:42,035 [INFO] Fetched 26 alerts from Elasticsearch
+2026-05-27 17:51:42,035 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,059 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,059 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,080 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,081 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,108 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,108 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,133 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,134 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,169 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,170 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,208 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,209 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,230 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,231 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,253 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,253 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,282 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,282 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,305 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,305 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,329 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,330 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,353 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,353 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,373 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,374 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,393 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,393 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,422 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,422 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,442 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,443 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,466 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,467 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,495 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,495 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,517 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,518 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,538 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,538 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,559 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,559 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,580 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,580 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,601 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,602 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,623 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,625 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,644 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:51:42,644 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:51:42,663 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:52,757 [INFO] 🚀 SOC SOAR Integration started. Polling every 5 minutes...
+2026-05-27 17:52:52,763 [INFO] POST http://localhost:9200/filebeat-*/_search [status:200 duration:0.005s]
+2026-05-27 17:52:52,763 [INFO] Fetched 26 alerts from Elasticsearch
+2026-05-27 17:52:52,764 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:52,790 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:52,791 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:52,819 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:52,819 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:52,848 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:52,848 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:52,870 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:52,871 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:52,892 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:52,893 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:52,918 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:52,919 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:52,960 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:52,961 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:52,981 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:52,982 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,007 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:53,007 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,032 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:53,033 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,060 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:53,060 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,098 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:53,098 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,122 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:53,122 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,144 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:53,145 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,169 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:53,169 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,189 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:53,189 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,213 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:53,214 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,245 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:53,245 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,266 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:53,267 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,285 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:53,286 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,310 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:53,311 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,336 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:53,337 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,360 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:53,360 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,380 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:53,381 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,400 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:52:53,400 [INFO] Processing alert: Unknown Rule [medium]
+2026-05-27 17:52:53,419 [ERROR] TheHive error 403: {"type":"AuthorizationError","message":"You are not authorized to [Create case] POST /api/v1/case, you don't have the permission manageCase/create."}
+2026-05-27 17:57:53,464 [INFO] POST http://localhost:9200/filebeat-*/_search [status:200 duration:0.043s]
+2026-05-27 17:57:53,464 [INFO] Fetched 26 alerts from Elasticsearch
+2026-05-27 18:02:53,521 [INFO] POST http://localhost:9200/filebeat-*/_search [status:200 duration:0.056s]
+2026-05-27 18:02:53,523 [INFO] Fetched 26 alerts from Elasticsearch
+2026-05-27 18:07:53,547 [INFO] POST http://localhost:9200/filebeat-*/_search [status:200 duration:0.018s]
+2026-05-27 18:07:53,549 [INFO] Fetched 26 alerts from Elasticsearch
+2026-05-27 18:12:53,568 [INFO] POST http://localhost:9200/filebeat-*/_search [status:200 duration:0.017s]
+2026-05-27 18:12:53,569 [INFO] Fetched 26 alerts from Elasticsearch

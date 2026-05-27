@@ -1,0 +1,25 @@
+# SOC SOAR Integration Config
+# Copy to config.yml and fill in your values
+
+elasticsearch:
+  host: "http://localhost:9200"
+  user: "elastic"
+  password: "Kali@SOC123!"
+  index: "filebeat-*"
+
+thehive:
+  url: "http://localhost:9000"
+  api_key: "ef1Wfm5iYoswvGtEvT8XokDKeq3FJhXC"
+
+slack:
+  webhook_url: 
+
+smtp:
+  host: "smtp.gmail.com"
+  port: 587
+  user: "soc86976@gmail.com"
+  password: "Sathiz3113"
+
+alert_email: "sathiz3113@gmail.com"
+
+poll_interval_seconds: 12

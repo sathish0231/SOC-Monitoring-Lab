@@ -1,0 +1,54 @@
+title: Ransomware Activity Detection
+id: c3d4e5f6-a7b8-9012-cdef-123456789012
+status: stable
+description: Detects ransomware behavior including mass file renaming, deletion of shadow copies, and ransom note creation.
+references:
+  - https://attack.mitre.org/techniques/T1486/
+  - https://attack.mitre.org/techniques/T1490/
+author: Cipherkrish69x
+date: 2025/05/26
+tags:
+  - attack.impact
+  - attack.t1486
+  - attack.t1490
+  - attack.t1489
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_shadow_copy:
+    CommandLine|contains:
+      - 'vssadmin delete shadows'
+      - 'wmic shadowcopy delete'
+      - 'bcdedit /set {default} recoveryenabled No'
+      - 'wbadmin delete catalog'
+  selection_ransom_note:
+    TargetFilename|endswith:
+      - 'README.txt'
+      - 'HOW_TO_DECRYPT.txt'
+      - 'RECOVER_FILES.txt'
+      - '!DECRYPT.txt'
+  selection_mass_rename:
+    EventID: 4663
+    ObjectName|endswith:
+      - '.locked'
+      - '.encrypted'
+      - '.enc'
+      - '.crypt'
+      - '.crypted'
+  condition: 1 of selection_*
+fields:
+  - CommandLine
+  - Image
+  - TargetFilename
+  - ObjectName
+  - User
+falsepositives:
+  - Legitimate backup software operations
+  - System administrators performing maintenance
+level: critical
+mitre:
+  tactic: Impact
+  technique:
+    - Data Encrypted for Impact (T1486)
+    - Inhibit System Recovery (T1490)

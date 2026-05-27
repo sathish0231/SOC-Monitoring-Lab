@@ -1,0 +1,17 @@
+filebeat.inputs:
+  - type: log
+    enabled: true
+    paths:
+      - /var/log/*.log
+
+output.elasticsearch:
+  hosts: ["http://elasticsearch:9200"]
+  username: "elastic"
+  password: "Kali@SOC123!"
+
+setup.kibana:
+  host: "http://kibana:5601"
+  username: "elastic"
+  password: "Kali@SOC123!"
+
+setup.ilm.enabled: false
